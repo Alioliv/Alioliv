@@ -12,6 +12,3 @@
 <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,git,github" />
 
 
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-purple?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alice-oliveira-cotrim)
